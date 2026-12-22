@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glam Hub | Home</title>
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --soft-pink: #FDF2F8;
+            --deep-purple: #4C1D95;
+            --vibrant-pink: #DB2777;
+        }
+
+        body { 
+            font-family: 'Poppins', sans-serif; 
+            background-color: var(--soft-pink); 
+            color: #374151; 
+        }
+
+        /* LOGO AREA */
+        .brand-container {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .logo-circle {
+            width: 45px; height: 45px;
+            background: linear-gradient(135deg, var(--vibrant-pink), var(--deep-purple));
+            border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            color: white; font-size: 20px;
+            box-shadow: 0 4px 10px rgba(219, 39, 119, 0.3);
+        }
+        .brand-name {
+            font-size: 1.6rem; font-weight: 600;
+            color: var(--deep-purple);
+        }
+
+        /* NAVIGATION BUTTONS WITH ICONS */
+        .nav-btn {
+            color: var(--deep-purple) !important;
+            background-color: #F3E8FF;
+            font-weight: 500;
+            margin: 0 4px;
+            padding: 8px 18px !important;
+            border-radius: 25px;
+            border: 1.5px solid #E9D5FF;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .nav-btn:hover {
+            background: linear-gradient(135deg, var(--vibrant-pink), var(--deep-purple));
+            color: white !important;
+            border-color: transparent;
+            box-shadow: 0 4px 12px rgba(219, 39, 119, 0.25);
+            transform: translateY(-2px);
+        }
+
+        .nav-btn.active {
+            background: linear-gradient(135deg, var(--vibrant-pink), var(--deep-purple));
+            color: white !important;
+            border-color: transparent;
+            box-shadow: 0 4px 10px rgba(76, 29, 149, 0.2);
+        }
+
+        /* HERO BANNER */
+        .hero-banner {
+            background: linear-gradient(rgba(76, 29, 149, 0.75), rgba(219, 39, 119, 0.75)), 
+                        url('https://images.unsplash.com/photo-1562322140-8baeececf3df?w=1200');
+            background-size: cover; background-position: center;
+            color: white; padding: 50px 20px;
+            text-align: center; border-radius: 20px; margin-bottom: 30px;
+            box-shadow: 0 8px 20px rgba(76, 29, 149, 0.15);
+        }
+
+        /* SIDEBAR & CARDS */
+        .sidebar-item {
+            background: white; border: none; padding: 14px 20px;
+            margin-bottom: 10px; border-radius: 12px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.04);
+            transition: 0.3s; cursor: pointer;
+            font-weight: 500; color: #4B5563;
+        }
+        .sidebar-item:hover { 
+            background: var(--vibrant-pink); 
+            color: white; 
+            transform: translateX(8px); 
+        }
+
+        .service-card {
+            border-radius: 20px; overflow: hidden; border: none;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.06);
+            transition: transform 0.3s, box-shadow 0.3s;
+            background: white;
+        }
+        .service-card:hover { 
+            transform: translateY(-8px); 
+            box-shadow: 0 14px 25px rgba(219, 39, 119, 0.15);
+        }
+        .service-card img { height: 200px; object-fit: cover; }
+
+        .btn-card {
+            border: 1px solid var(--deep-purple);
+            color: var(--deep-purple);
+            border-radius: 20px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+        .btn-card:hover {
+            background: var(--deep-purple);
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center py-3">
+            <div class="brand-container">
+                <div class="logo-circle"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                <div class="brand-name">Glam Hub</div>
+            </div>
+            <nav class="d-flex align-items-center">
+                <a href="index.html" class="nav-btn active">
+                    <i class="fa-solid fa-house"></i> Home
+                </a>
+                <a href="about.html" class="nav-btn">
+                    <i class="fa-solid fa-circle-info"></i> About Us
+                </a>
+                <a href="contact.html" class="nav-btn">
+                    <i class="fa-solid fa-envelope"></i> Contact
+                </a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Hero Banner -->
+    <div class="container">
+        <div class="hero-banner">
+            <h1 class="display-4 fw-bold">Glow & Glam Studio</h1>
+            <p class="lead mb-0">Unleashing your inner beauty with elegance & perfection.</p>
+        </div>
+    </div>
+
+    <!-- Main Content Area -->
+    <div class="container pb-5">
+        <div class="row g-4">
+            <!-- Sidebar -->
+            <div class="col-lg-3">
+                <div class="sidebar-item"><i class="fa-solid fa-spa me-2"></i> Skincare Treatments</div>
+                <div class="sidebar-item"><i class="fa-solid fa-heart me-2"></i> Bridal & Event Makeup</div>
+                <div class="sidebar-item"><i class="fa-solid fa-scissors me-2"></i> Hair Styling & Spa</div>
+                <div class="sidebar-item"><i class="fa-solid fa-hand-sparkles me-2"></i> Nail Art & Care</div>
+                <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=500" class="img-fluid rounded-4 mt-3 shadow-sm" alt="Expert">
+            </div>
+
+            <!-- Content Area -->
+            <div class="col-lg-9">
+                <h3 class="mb-4 fw-bold" style="color: var(--deep-purple);">Our Top Services</h3>
+                <div class="row g-4">
+                    <!-- Service 1 -->
+                    <div class="col-md-4">
+                        <div class="service-card h-100 d-flex flex-column">
+                            <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=500" class="w-100" alt="Aesthetic Makeup">
+                            <div class="p-3 d-flex flex-column flex-grow-1">
+                                <h5 class="fw-semibold">Aesthetic Makeup</h5>
+                                <p class="text-muted small flex-grow-1">Custom looks for every special occasion.</p>
+                                <button class="btn btn-card btn-sm w-100 mt-2"><i class="fa-solid fa-arrow-right me-1"></i> Details</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Service 2 -->
+                    <div class="col-md-4">
+                        <div class="service-card h-100 d-flex flex-column">
+                            <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=500&auto=format&fit=crop&q=80" class="w-100" alt="Hydra Skincare">
+                            <div class="p-3 d-flex flex-column flex-grow-1">
+                                <h5 class="fw-semibold">Hydra Skincare</h5>
+                                <p class="text-muted small flex-grow-1">Rejuvenate your skin with our expert care.</p>
+                                <button class="btn btn-card btn-sm w-100 mt-2"><i class="fa-solid fa-arrow-right me-1"></i> Details</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Service 3 -->
+                    <div class="col-md-4">
+                        <div class="service-card h-100 d-flex flex-column">
+                            <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=500" class="w-100" alt="Hair Styling">
+                            <div class="p-3 d-flex flex-column flex-grow-1">
+                                <h5 class="fw-semibold">Hair Styling</h5>
+                                <p class="text-muted small flex-grow-1">Trendy cuts and professional styling.</p>
+                                <button class="btn btn-card btn-sm w-100 mt-2"><i class="fa-solid fa-arrow-right me-1"></i> Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
